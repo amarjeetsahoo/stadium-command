@@ -1,4 +1,4 @@
-# CrowdCommand 🏟️
+# App Name - CrowdCommand 🏟️
 
 ### Stadium Crowd Management & Emergency Command Center
 
